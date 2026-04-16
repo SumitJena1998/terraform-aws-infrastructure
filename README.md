@@ -1,6 +1,6 @@
 # terraform-aws-infrastructure
 
-**# 🚀 Terraform AWS Infrastructure (Production-Ready DevOps Setup)
+ 🚀 Terraform AWS Infrastructure (Production-Ready DevOps Setup)
 
 This project demonstrates a **modular, scalable, and production-grade Infrastructure as Code (IaC)** setup using Terraform on AWS.
 It follows **industry best practices** such as modular architecture, environment isolation, and remote state management.
